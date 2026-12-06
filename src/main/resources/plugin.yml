@@ -1,0 +1,14 @@
+name: SlimeKingBoss
+version: 1.0.0
+main: com.example.slimeking.SlimeKingPlugin
+api-version: '1.21'
+author: "Codex §eTAHAI§r"
+commands:
+  spawnslimeking:
+    description: 在当前位置召唤史莱姆王
+    usage: /spawnslimeking
+    permission: slimeking.spawn
+permissions:
+  slimeking.spawn:
+    description: 允许召唤史莱姆王
+    default: op
